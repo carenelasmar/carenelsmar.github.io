@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Elie & Caren</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ✅ GLOBAL Floating Hearts (whole invitation) -->
+  <div class="hearts-global" aria-hidden="true"></div>
+
+  <!-- Background music (starts after user tap) -->
+  <audio id="bgMusic" loop preload="auto">
+    <source src="music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- Top controls -->
+  <div class="topbar">
+    <button class="icon-btn" id="musicBtn" aria-label="Toggle music" title="Music">🔈</button>
+    <button class="pill" id="langBtn" aria-label="Toggle language">AR</button>
+  </div>
+
+  <!-- Slider -->
+  <main class="slider" id="slider" aria-label="Wedding invitation slides">
+
+   <!-- Slide 1: Tap to Start -->
+<section class="slide is-active" data-bg="images/slide1.jpg">
+  <div class="overlay"></div>
+  <div class="content center">
+
+    <!-- NEW BIG TITLE -->
+    <div class="hero-title"
+         data-en="You are invited to a beautiful beginning…"
+         data-ar="مدعوون لبداية جميلة…">
+      You are invited to a beautiful beginning…
+    </div>
+
+    <div class="start-ring" id="startBtn" role="button" tabindex="0">
+      <div class="start-text">
+        <div class="start-title" data-en="Start" data-ar="ابدأ">Start</div>
+      </div>
+    </div>
+
+    <div class="sub" data-en="Tap to start" data-ar="اضغط للبدء">Tap to start</div>
+
+    <div class="hint" data-en="Swipe left" data-ar="اسحب لليسار">
+      Swipe left
+      <div class="arrow">←</div>
+    </div>
+  </div>
+</section>
+    <!-- Slide 2: Invitation -->
+    <section class="slide" data-bg="images/slide2.jpg">
+      <div class="overlay"></div>
+      <div class="content">
+        <div class="verse" data-en="“So they are no longer two, but one flesh…”<br><span class='small'>Matthew 19:6</span>"
+             data-ar="&quot;فَلَيْسَا بَعْدُ ٱثْنَيْنِ بَلْ جَسَدٌ وَاحِدٌ...&quot;<br><span class='small'>متى ١٩:٦</span>">
+          “So they are no longer two, but one flesh…”
+          <br><span class="small">Matthew 19:6</span>
+        </div>
+
+        <div class="invite-block">
+          <div class="lead" data-en="With joyous hearts," data-ar="بِقُلُوبٍ مَمْلُوءَةٍ بِٱلفَرَح،">With joyous hearts,</div>
+
+          <div class="parents" data-en="Jaafar Saadeh &amp; Daher El Asmar"
+               data-ar="السيد جعفر سعادة و السيد ضاهر الأسمر">
+            Jaafar Saadeh & Daher El Asmar
+          </div>
+
+          <div class="lead2"
+               data-en="request the honor of your presence to celebrate the wedding of their son and daughter"
+               data-ar="يتشرفان بدعوتكم لحضور حفل زفاف ابنهما وابنتهما">
+            request the honor of your presence to celebrate the wedding of their son and daughter
+          </div>
+
+          <div class="names-script"
+     data-en="Elie & Caren"
+     data-ar="إيلي و كارن">
+  Elie <span class="amp">&amp;</span> Caren
+</div>
+
+          <div class="date"
+               data-en="Saturday, June 27, 2026"
+               data-ar="السبت، ٢٧ حزيران ٢٠٢٦">
+            Saturday, June 27, 2026
+          </div>
+        </div>
+
+        <div class="hint" data-en="Swipe left" data-ar="اسحب لليسار">
+          Swipe left <div class="arrow">←</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 3: Ceremony -->
+    <section class="slide" data-bg="images/slide3.jpeg">
+      <div class="overlay"></div>
+      <div class="content">
+        <div class="title" data-en="Wedding Ceremony" data-ar="الإكليل">Wedding Ceremony</div>
+
+        <div class="info">
+          <div class="row">
+            <div class="icon">📅</div>
+            <div class="txt" data-en="June 27, 2026" data-ar="٢٧ حزيران ٢٠٢٦">June 27, 2026</div>
+          </div>
+          <div class="row">
+            <div class="icon">🕕</div>
+            <div class="txt" data-en="6:00 pm" data-ar="٦:٠٠ مساء">6:00 pm</div>
+          </div>
+          <div class="row">
+            <div class="icon">📍</div>
+            <div class="txt"
+                 data-en="Saint Georges Church, Bekfaya"
+                 data-ar="كنيسة مار جرجس، بكفيا">Saint Georges Church, Bekfaya</div>
+          </div>
+        </div>
+
+        <a class="cta" target="_blank"
+           href="https://maps.app.goo.gl/kq51roRV7UsMzKbs8">
+          <span data-en="Location Map" data-ar="الخريطة">Location Map</span>
+        </a>
+
+        <div class="hint" data-en="Swipe left" data-ar="اسحب لليسار">
+          Swipe left <div class="arrow">←</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 4: Reception -->
+    <section class="slide" data-bg="images/slide4.jpeg">
+      <div class="overlay"></div>
+      <div class="content">
+        <div class="title" data-en="Wedding Dinner" data-ar="العشاء">Wedding Dinner</div>
+
+        <div class="info">
+          <div class="row">
+            <div class="icon">📅</div>
+            <div class="txt" data-en="June 27, 2026" data-ar="٢٧ حزيران ٢٠٢٦">June 27, 2026</div>
+          </div>
+          <div class="row">
+            <div class="icon">🕖</div>
+            <div class="txt"
+                 data-en="7:00 pm (Guests arrival)"
+                 data-ar="٧:٠٠ مساء (وصول الضيوف)">
+              7:00 pm (Guests arrival)
+            </div>
+          </div>
+          <div class="row">
+            <div class="icon">📍</div>
+            <div class="txt"
+                 data-en="Aurelia, Bekfaya (bhersaf)"
+                 data-ar="اوريليا,بكفيا (بحرصاف)">
+              Aurelia, Bekfaya (Bhersaf)
+            </div>
+          </div>
+        </div>
+
+        <a class="cta" target="_blank"
+           href="https://maps.app.goo.gl/hfpEqj73owBJCMPR9">
+          <span data-en="Location Map" data-ar="الخريطة">Location Map</span>
+        </a>
+
+        <div class="hint" data-en="Swipe left" data-ar="اسحب لليسار">
+          Swipe left <div class="arrow">←</div>
+        </div>
+      </div>
+    </section>
+
+    
+
+    
+<!-- Slide: Program of the Day -->
+<section class="slide" data-bg="images/slide8.jpg">
+  <div class="overlay"></div>
+
+  <div class="content center program-slide">
+
+    <div class="program-card">
+
+      <div class="program-title"
+           data-en="Program of the Day"
+           data-ar="برنامج اليوم">
+        Program of the Day
+      </div>
+
+      <div class="program-list">
+
+        <!-- Groom -->
+        <div class="program-row">
+          <div class="program-time" data-en="3:30 pm" data-ar="٣:٣٠ مساء">3:30 pm</div>
+          <div class="program-details">
+            <div class="program-place"
+                 data-en="Groom Gathering"
+                 data-ar="تجمع العريس">
+              Groom Gathering
+            </div>
+            <div class="program-location"
+                 data-en="Groom House, Mansourieh"
+                 data-ar="منزل العريس, منصورية">
+              Bekfaya
+            </div>
+          </div>
+        </div>
+
+        <!-- Bride -->
+        <div class="program-row">
+  <div class="program-time" data-en="4:30 pm" data-ar="٤:٣٠ مساء">4:30 pm</div>
+
+  <div class="program-details">
+    <div class="program-place"
+         data-en="Bride Reception"
+         data-ar="استقبال العروس">
+      Bride Reception
+    </div>
+
+    <div class="program-location-line">
+      <div class="program-location"
+           data-en="The Ray Hotel, Ain Saadeh"
+           data-ar="فندق ذا راي، عين سعادة">
+        The Ray Hotel, Ain Saadeh
+      </div>
+
+      <a class="program-map-btn"
+         href="https://maps.app.goo.gl/2anEecc3D1twg9Cs7"
+         target="_blank"
+         rel="noopener noreferrer">
+        <span data-en="Location" data-ar="الموقع">Location</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+        <!-- Ceremony -->
+        <div class="program-row">
+          <div class="program-time" data-en="6:00 pm" data-ar="٦:٠٠ مساء">6:00 pm</div>
+          <div class="program-details">
+            <div class="program-place"
+                 data-en="Wedding Ceremony"
+                 data-ar="الإكليل">
+              Wedding Ceremony
+            </div>
+            <div class="program-location"
+                 data-en="Saint Georges Church, Bekfaya"
+                 data-ar="كنيسة مار جرجس، بكفيا">
+              Saint Georges Church, Bekfaya
+            </div>
+          </div>
+        </div>
+
+        <!-- Dinner -->
+        <div class="program-row">
+          <div class="program-time" data-en="7:00 pm" data-ar="٧:٠٠ مساء">7:00 pm</div>
+          <div class="program-details">
+            <div class="program-place"
+                 data-en="Wedding Celebration"
+                 data-ar="الاحتفال">
+              Wedding Celebration
+            </div>
+            <div class="program-location"
+                 data-en="Aurelia, Bekfaya"
+                 data-ar="اوريليا، بكفيا">
+              Aurelia, Bekfaya
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="program-note"
+           data-en="A day filled with love, joy, and unforgettable moments."
+           data-ar="يوم مليء بالمحبة والفرح ولحظات لا تُنسى.">
+        A day filled with love, joy, and unforgettable moments.
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- Slide 6: Gift -->
+    <section class="slide" data-bg="images/slide6.jpg">
+      <div class="overlay"></div>
+
+      <div class="content center gift-slide">
+        <div class="gift-card">
+          <div class="gift-title"
+               data-en="With Love & Blessings"
+               data-ar="بالمحبة والبركة">
+            With Love & Blessings
+          </div>
+
+          <div class="gift-text"
+               data-en="Your presence is truly enough for us.<br>If you would like to offer a gift,<br>please find our wedding registry below."
+               data-ar="حضوركم ومشاركتكم لنا هذا اليوم يكفياننا سعادة.<br>وإن أحببتم تقديم هدية،<br>تجدون سجل الهدايا الخاص بزفافنا أدناه.">
+            Your presence is truly enough for us.<br>
+            If you would like to offer a gift,<br>
+            please find our wedding registry below.
+          </div>
+
+          <div class="bank-box">
+            <div><strong>Account Name:</strong> Elie &amp; Caren</div>
+            <div><strong>WHISH ACCOUNT:</strong> 20677045-03 </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- Slide 5: RSVP -->
+    <section class="slide" data-bg="images/slide5.jpg">
+      <div class="overlay"></div>
+      <div class="content">
+        <div class="title" data-en="Be Our Guest" data-ar="كونوا ضيوفنا">Be Our Guest</div>
+        <div class="subtitle"
+             data-en="Please reply (RSVP)"
+             data-ar="يرجى تأكيد الحضور (RSVP)">
+          Please reply (RSVP)
+        </div>
+
+        <div class="card">
+          <div class="grid">
+            <div class="field">
+              <label data-en="Name" data-ar="الاسم">Name</label>
+              <input id="rsvpName" type="text" placeholder="e.g., john doe" />
+              <div class="tiny" data-en="Auto-filled from link if you send: ?to=Full%20Name"
+                   data-ar="يُملأ تلقائياً من الرابط إذا أرسلت: ?to=الاسم">
+                Auto-filled from link if you send: ?to=Full%20Name
+              </div>
+            </div>
+
+            <div class="field">
+              <label data-en="Attending" data-ar="الحضور">Attending</label>
+              <select id="attending">
+                <option value="yes" data-en="Yes" data-ar="نعم">Yes</option>
+                <option value="no" data-en="No" data-ar="لا">No</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label data-en="Number of Guests" data-ar="عدد الضيوف">Number of Guests</label>
+              <input id="guests" type="number" min="0" max="10" value="1" />
+            </div>
+
+            <div class="field">
+              <label data-en="Phone (optional)" data-ar="الهاتف (اختياري)">Phone (optional)</label>
+              <input id="phone" type="tel" placeholder="+961 …" />
+            </div>
+
+            <div class="field full">
+              <label data-en="Note (optional)" data-ar="ملاحظة (اختياري)">Note (optional)</label>
+              <input id="note" type="text" placeholder="Anything we should know?" />
+            </div>
+          </div>
+
+          <button class="submit" id="submitBtn">
+            <span data-en="RSVP" data-ar="تأكيد">RSVP</span>
+          </button>
+
+          <div class="contact">
+            <span data-en="RSVP Phone:" data-ar="هاتف RSVP:">RSVP Phone:</span>
+            <span class="blank">__________</span>
+          </div>
+
+          <div class="status" id="status"></div>
+        </div>
+
+        <div class="final"
+             data-en="We can’t wait to celebrate with you."
+             data-ar="ننتظركم لنحتفل معاً.">
+          We can’t wait to celebrate with you.
+        </div>
+      </div>
+    </section>
+     <!-- Slide 7: Final Romantic (No Image) -->
+<section class="slide" data-bg="images/slide7.jpg">
+  <div class="overlay"></div>
+
+  <div class="content center final-clean">
+
+    <div class="quote"
+         data-en="And so the adventure begins..."
+         data-ar="وهكذا تبدأ الحكاية...">
+      And so the adventure begins...
+    </div>
+
+    <div class="names-final"
+         data-en="Elie & Caren"
+         data-ar="إيلي و كارن">
+      Elie & Caren
+    </div>
+
+    <div class="date-final"
+         data-en="June 27, 2026"
+         data-ar="٢٧ حزيران ٢٠٢٦">
+      June 27, 2026
+    </div>
+
+    <div class="heart">♡</div>
+
+  </div>
+</section>
+
+    <!-- Dots -->
+    <div class="dots" id="dots" aria-hidden="true"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
